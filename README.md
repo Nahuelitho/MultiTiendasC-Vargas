@@ -121,7 +121,7 @@ Lo hice para que los comercios locales tengan un lugar centralizado donde mostra
 
 Además, un usuario con rol CLIENTE puede armar un carrito básico: agregar productos desde la ficha de cada producto, ver el total, cambiar cantidades y eliminar ítems. El carrito se guarda en la base (`Carritos` + `CarritoItems`), valida stock y se muestra un contador en el header. El checkout todavía no está implementado.
 
-**Autor:** Vargas, Nahuel Darío - Potrero de los Funes, San Luis - nahuel11906@gmail.com
+**Autor:** Vargas, Nahuel Darío - Ciudad de La Punta, San Luis - nahuel11906@gmail.com
 
 ---
 
